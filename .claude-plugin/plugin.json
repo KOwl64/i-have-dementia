@@ -1,0 +1,9 @@
+{
+  "name": "i-have-dementia",
+  "version": "0.1.0",
+  "description": "Shape output for a reader living with dementia or their carer, with a companion Alzheimer's and dementia knowledge skill.",
+  "author": {
+    "name": "Paul Gooch",
+    "url": "https://github.com/KOwl64"
+  }
+}

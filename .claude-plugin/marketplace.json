@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "i-have-dementia",
+  "description": "Dementia-aware output shaping and Alzheimer's/dementia knowledge skills.",
+  "owner": {
+    "name": "Paul Gooch"
+  },
+  "plugins": [
+    {
+      "name": "i-have-dementia",
+      "description": "Clear, calm, one-step-at-a-time output for a reader living with dementia or their carer.",
+      "source": "./",
+      "category": "accessibility"
+    }
+  ]
+}

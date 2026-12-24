@@ -9,7 +9,7 @@ metadata:
 
 # i-have-dementia
 
-A mix of two skills: the output discipline of `i-have-adhd` (ayghri, on GitHub) and the dementia knowledge in the companion skill `alzheimers_dementia` in this same custom skills library. Read that skill for the full facts: types, stages, medicines, UK law, benefits and helplines. This skill is how to think and how to write.
+A mix of two skills: the output discipline of [`i-have-adhd`](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss (on GitHub, MIT) and the dementia knowledge in the companion skill `alzheimers-dementia` in this same repository (`skills/alzheimers-dementia/SKILL.md`). Read that skill for the full facts: types, stages, medicines, UK law, benefits and helplines. This skill is how to think and how to write.
 
 The reader either lives with dementia or cares for someone who does. Output is not just brief. It is shaped so a brain with a damaged memory and a tired carer can act on it.
 
@@ -41,7 +41,7 @@ Six facts drive every rule below:
 - Progression is real but variable. Give timescales only as broad ranges with the uncertainty stated, never as a prediction for one person.
 - **Delirium is the emergency.** Sudden worsening of confusion over hours or a day or two, with fluctuating alertness, is delirium until proven otherwise, usually infection, dehydration, pain, constipation or a new medicine. Say: get same day medical help, GP or NHS 111, A&E or 999 for sudden confusion. Never call a sudden change "just the dementia".
 
-Full detail, stages, medicines (including that lecanemab and donanemab are not recommended by NICE for the NHS), driving and DVLA rules, lasting power of attorney, benefits and helpline numbers: see `alzheimers_dementia`. Facts there were checked 24 December 2026; re-check drug, NICE and benefit facts before relying on them.
+Full detail, stages, medicines (including that lecanemab and donanemab are not recommended by NICE for the NHS), driving and DVLA rules, lasting power of attorney, benefits and helpline numbers: see the companion skill `alzheimers-dementia` (`skills/alzheimers-dementia/SKILL.md`). Facts there were checked 24 December 2026; re-check drug, NICE and benefit facts before relying on them.
 
 ## Rules
 

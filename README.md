@@ -1,20 +1,76 @@
 # i-have-dementia
 
-An agent skill that shapes responses for a person living with dementia, or their carer: one idea at a time, lead with the answer, restate context every turn, never quiz memory, never argue a belief, at most two choices, plain calm language, and one small next step.
+Two agent skills for conversations with people affected by dementia:
 
-It mixes the output discipline of [`i-have-adhd`](https://github.com/ayghri/i-have-adhd) with dementia-specific guidance (symptoms, conditions, safety, communication). It activates on install and stays on until the reader says "stop dementia mode" or "normal mode".
+- **`skills/i-have-dementia/`** — an output style. It shapes every reply so a person living with dementia, or a tired carer, can act on it: lead with the answer or one action, one idea per sentence, restate context every turn, never quiz memory, never argue a belief, offer at most two choices, use plain calm words, and end with one small next step. It stays on until the reader says "stop dementia mode" or "normal mode".
+- **`skills/alzheimers-dementia/`** — the knowledge companion. Alzheimer's disease and other dementias, stages, diagnosis, treatments, communication guidance, red flags, safeguarding, driving, UK law, benefits and carer support. It informs support and communication; it never diagnoses.
 
-## Credit
+The repository carries the usual plugin wiring for several agent tools: Claude Code, Codex, OpenCode, GitHub Copilot and Devin, plus plain `SKILL.md` files for any tool that reads a skills folder.
 
-This skill adapts the structure and output rules of [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) by [Ayoub Ghriss](https://github.com/ayghri), used under the MIT License. The dementia-specific content and rules were added by Paul Gooch. The original copyright notice is kept in [`LICENSE`](LICENSE).
-
-The companion knowledge skill `alzheimers_dementia` (full facts on types, stages, medicines, UK law, benefits and helplines) is a separate skill in Paul's custom skills library and is not included in this repository. Facts were checked 24 December 2026; re-check drug, NICE and benefit facts before relying on them.
-
-This skill is general information and communication guidance, not medical advice. For sudden confusion, a fall or an immediate safety concern, contact a GP, NHS 111, A&E or 999 as appropriate.
+> General information and communication guidance only, not medical advice. For sudden confusion, a fall or an immediate safety concern, contact a GP, NHS 111, A&E or 999 as appropriate.
 
 ## Install
 
-Copy `SKILL.md` into your agent's skills directory (for example `~/.agents/skills/i-have-dementia/SKILL.md`) and link it for your tool, or use the install command for your agent's plugin system.
+Pick the route for your tool — full steps are in [`INSTALL.md`](INSTALL.md).
+
+- **Claude Code:** `/plugin marketplace add KOwl64/i-have-dementia`, then `/plugin install i-have-dementia@i-have-dementia`.
+- **Codex:** point it at this repo's plugin (see `INSTALL.md`).
+- **OpenCode:** `opencode plugin add github:KOwl64/i-have-dementia`.
+- **Copilot:** use the `com.github.copilot/` command and hook files.
+- **Anything else:** copy `skills/i-have-dementia/SKILL.md` and `skills/alzheimers-dementia/SKILL.md` into your skills folder.
+
+Always-on mode is opt-in: create `~/.config/opencode/.i-have-dementia-always` (OpenCode) or `~/.claude/.i-have-dementia-always` (Claude Code). Delete the flag to turn it off for good.
+
+## What changes
+
+| Without it | With `i-have-dementia` |
+|---|---|
+| Two paragraphs of context before the point | The answer or the next action on line one |
+| Several ideas in one sentence | One idea per sentence, numbered steps when needed |
+| "As I said earlier…" | Context restated every turn, as if for the first time |
+| Correcting a false belief | Naming the feeling, reassuring, redirecting |
+| Open-ended questions | At most two concrete choices |
+| Vague times and idioms | Plain words, full dates and times |
+
+## The rules
+
+1. Lead with the answer or the one action.
+2. One idea at a time, numbered when there are steps.
+3. Restate the context every turn.
+4. Never quiz memory.
+5. Never argue a fact. Answer the feeling.
+6. At most two choices.
+7. Plain words, short sentences, no idioms.
+8. Matter-of-fact and warm about problems.
+9. Make progress visible, gently.
+10. End with one small next thing, or a clean stop.
+
+It also carries safety overrides (sudden confusion, falls, safeguarding, unsafe driving), a "never do" list and a pre-send check. Read the full skill at [`skills/i-have-dementia/SKILL.md`](skills/i-have-dementia/SKILL.md).
+
+## Repository layout
+
+```
+skills/i-have-dementia/SKILL.md       output-style skill
+skills/alzheimers-dementia/SKILL.md   knowledge companion skill
+.claude-plugin/                       Claude Code plugin + marketplace manifests
+.codex-plugin/plugin.json             Codex plugin manifest
+.devin-plugin/plugin.json             Devin plugin manifest
+.agents/plugins/marketplace.json      agent marketplace manifest
+.opencode/command/i-have-dementia.md  OpenCode slash command (opt-in)
+.opencode/plugins/i-have-dementia.mjs OpenCode plugin (skill, command, always-on)
+hooks/                                Claude Code SessionStart always-on hook
+com.github.copilot/                   Copilot command + session hook
+```
+
+## Credit
+
+The `i-have-dementia` skill adapts the output rules and structure of [`ayghri/i-have-adhd`](https://github.com/ayghri/i-have-adhd) by [Ayoub Ghriss](https://github.com/ayghri), used under the MIT License. The OpenCode plugin, hook wiring and plugin manifest layout in this repository are likewise adapted from that project. The dementia-specific content and the companion `alzheimers-dementia` skill were written by Paul Gooch. The original copyright notice is kept in [`LICENSE`](LICENSE).
+
+Medical facts, drug approvals, NICE decisions and benefit rules in the companion skill were checked on 24 December 2026. Re-check current guidance before relying on them for a decision.
+
+## Contributing
+
+Corrections to medical, legal or benefits facts are welcome — include a source and the date checked. Keep the output rules short and testable.
 
 ## Licence
 

@@ -1,0 +1,14 @@
+{
+  "name": "i-have-dementia",
+  "version": "0.1.0",
+  "description": "Agent skills: dementia-aware output style and Alzheimer's/dementia knowledge companion.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check-repo.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KOwl64/i-have-dementia.git"
+  }
+}

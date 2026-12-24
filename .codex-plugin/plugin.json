@@ -1,0 +1,37 @@
+{
+  "name": "i-have-dementia",
+  "version": "0.1.0",
+  "description": "Dementia-aware output shaping and Alzheimer's/dementia knowledge skills: one idea at a time, answer first, calm plain language.",
+  "author": {
+    "name": "Paul Gooch",
+    "url": "https://github.com/KOwl64"
+  },
+  "homepage": "https://github.com/KOwl64/i-have-dementia",
+  "repository": "https://github.com/KOwl64/i-have-dementia",
+  "license": "MIT",
+  "keywords": [
+    "dementia",
+    "alzheimers",
+    "carers",
+    "accessibility",
+    "output-style",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "I Have Dementia",
+    "shortDescription": "Calm, clear output for dementia readers and carers",
+    "longDescription": "Shape Codex responses for a reader living with dementia or caring for someone who is: lead with the answer, one idea at a time, restate context every turn, never quiz memory, offer at most two choices, and end with one small next step. Includes a companion knowledge skill on Alzheimer's and other dementias.",
+    "developerName": "Paul Gooch",
+    "category": "Accessibility",
+    "capabilities": [
+      "Instructions"
+    ],
+    "websiteURL": "https://github.com/KOwl64/i-have-dementia",
+    "defaultPrompt": [
+      "Use i-have-dementia for this task.",
+      "Make this answer calm, clear and one step at a time.",
+      "Use alzheimers-dementia to check the facts."
+    ]
+  }
+}

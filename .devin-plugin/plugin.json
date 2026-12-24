@@ -1,0 +1,19 @@
+{
+  "name": "i-have-dementia",
+  "version": "0.1.0",
+  "description": "Shape output for a reader living with dementia or caring for someone who is: lead with the answer, one idea at a time, restate context, never quiz memory, calm plain language.",
+  "author": {
+    "name": "Paul Gooch",
+    "url": "https://github.com/KOwl64"
+  },
+  "homepage": "https://github.com/KOwl64/i-have-dementia",
+  "repository": "https://github.com/KOwl64/i-have-dementia",
+  "license": "MIT",
+  "keywords": [
+    "dementia",
+    "alzheimers",
+    "carers",
+    "accessibility",
+    "output-style"
+  ]
+}
