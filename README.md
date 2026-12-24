@@ -1,3 +1,32 @@
+<p align="center">
+  <img src="./logo.png" alt="i-have-dementia" width="220" />
+</p>
+<p align="center">
+  <strong>Calm, clear answers for a brain that's had a long day. No diagnosis needed!</strong>
+</p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/KOwl64/i-have-dementia?style=flat" alt="License"></a>
+</p>
+
+<p align="center">
+  <strong title="English" aria-label="English">🇬🇧</strong> ·
+  <a href=".github/readme/README.zh-CN.md" title="简体中文" aria-label="简体中文">🇨🇳</a> ·
+  <a href=".github/readme/README.es.md" title="Español" aria-label="Español">🇪🇸</a> ·
+  <a href=".github/readme/README.ar.md" title="العربية" aria-label="العربية">🇸🇦</a> ·
+  <a href=".github/readme/README.fr.md" title="Français" aria-label="Français">🇫🇷</a> ·
+  <a href=".github/readme/README.pt-BR.md" title="Português (Brasil)" aria-label="Português (Brasil)">🇧🇷</a> ·
+  <a href=".github/readme/README.ru.md" title="Русский" aria-label="Русский">🇷🇺</a> ·
+  <a href=".github/readme/README.id.md" title="Bahasa Indonesia" aria-label="Bahasa Indonesia">🇮🇩</a> ·
+  <a href=".github/readme/README.de.md" title="Deutsch" aria-label="Deutsch">🇩🇪</a> ·
+  <a href=".github/readme/README.ja.md" title="日本語" aria-label="日本語">🇯🇵</a> ·
+  <a href=".github/readme/README.fa.md" title="فارسی" aria-label="فارسی">🇮🇷</a> ·
+  <a href=".github/readme/README.tr.md" title="Türkçe" aria-label="Türkçe">🇹🇷</a> ·
+  <a href=".github/readme/README.vi.md" title="Tiếng Việt" aria-label="Tiếng Việt">🇻🇳</a> ·
+  <a href=".github/readme/README.ko.md" title="한국어" aria-label="한국어">🇰🇷</a> ·
+  <a href=".github/readme/README.th.md" title="ภาษาไทย" aria-label="ภาษาไทย">🇹🇭</a> ·
+  <a href=".github/readme/README.my.md" title="မြန်မာ" aria-label="မြန်မာ">🇲🇲</a>
+</p>
+
 # i-have-dementia
 
 Two agent skills for conversations with people affected by dementia:
@@ -50,6 +79,8 @@ It also carries safety overrides (sudden confusion, falls, safeguarding, unsafe 
 ## Repository layout
 
 ```
+logo.png / logo.svg                   brain mascot artwork
+.github/readme/                       translated READMEs (15 languages)
 skills/i-have-dementia/SKILL.md       output-style skill
 skills/alzheimers-dementia/SKILL.md   knowledge companion skill
 .claude-plugin/                       Claude Code plugin + marketplace manifests
@@ -60,6 +91,7 @@ skills/alzheimers-dementia/SKILL.md   knowledge companion skill
 .opencode/plugins/i-have-dementia.mjs OpenCode plugin (skill, command, always-on)
 hooks/                                Claude Code SessionStart always-on hook
 com.github.copilot/                   Copilot command + session hook
+scripts/check-repo.mjs                manifest and skill sanity check
 ```
 
 ## Credit

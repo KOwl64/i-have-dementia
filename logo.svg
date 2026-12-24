@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="512" viewBox="0 0 640 512">
+  <rect width="640" height="512" rx="72" fill="#FBF6EC"/>
+
+  <!-- signpost on the right -->
+  <g>
+    <rect x="556" y="160" width="16" height="250" rx="8" fill="#9A6B3F"/>
+    <!-- Dementia board pointing left -->
+    <path d="M350 112 H598 V160 H350 L322 136 Z" fill="#7FC8C0" stroke="#3A8C84" stroke-width="4" stroke-linejoin="round"/>
+    <text x="462" y="141" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#12433F">Dementia (umbrella)</text>
+    <!-- Alzheimer's board pointing right -->
+    <path d="M572 176 H612 L640 200 L612 224 H572 Z" fill="#F6C667" stroke="#B98A26" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M330 176 H572 V224 H330 L302 200 Z" fill="#F6C667" stroke="#B98A26" stroke-width="4" stroke-linejoin="round" transform="translate(0 0)"/>
+    <text x="452" y="205" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#5A3E05">Alzheimer's (commonest)</text>
+    <!-- small wobbly base -->
+    <path d="M520 410 H608" stroke="#9A6B3F" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- brain -->
+  <g transform="translate(-10 20) scale(0.86)">
+    <path d="M95 265 C55 235 65 178 118 168 C120 116 185 92 228 122 C266 84 340 98 350 150 C408 158 428 225 392 262 C402 312 350 348 300 330 C268 366 198 366 170 330 C116 342 76 306 95 265 Z" fill="#F7A8C0" stroke="#CF6A8D" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M140 185 C160 160 195 165 195 195 C195 225 158 225 150 250" fill="none" stroke="#D97A9B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M245 135 C225 160 250 185 280 175 C310 165 330 185 320 210" fill="none" stroke="#D97A9B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M335 215 C350 240 330 265 305 262" fill="none" stroke="#D97A9B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M170 300 C195 320 230 315 245 292" fill="none" stroke="#D97A9B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M110 275 C130 295 160 290 168 265" fill="none" stroke="#D97A9B" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- glasses on forehead, askew -->
+    <g transform="rotate(-8 222 196)">
+      <circle cx="184" cy="196" r="34" fill="#FFFFFF" fill-opacity="0.35" stroke="#2E3A46" stroke-width="6"/>
+      <circle cx="260" cy="196" r="34" fill="#FFFFFF" fill-opacity="0.35" stroke="#2E3A46" stroke-width="6"/>
+      <path d="M218 196 H226" stroke="#2E3A46" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- eyes looking opposite ways -->
+    <circle cx="190" cy="202" r="8" fill="#2E3A46"/>
+    <circle cx="248" cy="200" r="8" fill="#2E3A46"/>
+    <circle cx="193" cy="198" r="2.5" fill="#FFFFFF"/>
+    <circle cx="251" cy="196" r="2.5" fill="#FFFFFF"/>
+    <path d="M196 262 C212 250 236 268 252 254" fill="none" stroke="#7A3550" stroke-width="6" stroke-linecap="round"/>
+    <text x="310" y="135" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#3A8C84">?</text>
+    <text x="102" y="132" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#B98A26">?</text>
+
+    <!-- keys held out -->
+    <path d="M118 300 C85 310 68 335 90 352" fill="none" stroke="#CF6A8D" stroke-width="8" stroke-linecap="round"/>
+    <g transform="rotate(18 88 360)">
+      <circle cx="78" cy="356" r="12" fill="none" stroke="#D4A017" stroke-width="6"/>
+      <path d="M90 356 H132 M118 356 V368 M130 356 V366" stroke="#D4A017" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- sticky note -->
+    <g transform="rotate(-6 150 420)">
+      <rect x="108" y="392" width="84" height="56" rx="5" fill="#FFE58A" stroke="#D4B23A" stroke-width="3"/>
+      <text x="150" y="416" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#5A4300">keys?</text>
+      <text x="150" y="436" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#5A4300">fridge?</text>
+    </g>
+  </g>
+
+  <!-- brand text -->
+  <text x="320" y="488" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#CF6A8D">i-have-dementia</text>
+</svg>
